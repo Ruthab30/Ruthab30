@@ -1,7 +1,6 @@
 ### Hi, I'm Rutha (ऋता) 👋
 
-Clinical Informatics researcher at UT Austin. I work with clinical data and test whether AI tools in healthcare deserve trust.
-
+Clinical Informatics researcher at UT Austin.
 - 🎓 MS Information Science (Health Informatics), UT Austin iSchool, 2026–28
 - 🏥 Researcher with Dell Medical School
 - 💻 Before this: UX Design Intern, IBM watsonx
